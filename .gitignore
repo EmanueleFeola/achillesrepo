@@ -1,0 +1,7 @@
+**/Data
+**/Support
+**/Wiki
+*.mat
+!Functions/General/*.mat
+device_opening.txt
+logtemp
